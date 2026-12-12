@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Sivasakthi! 👋
 
-<!--
-**sivasakthi-3003/sivasakthi-3003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer | B.Sc Computer Science Graduate
 
-Here are some ideas to get you started:
+I'm passionate about web development and creating user-friendly websites.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Full Stack Development.
+- 💻 Interested in Frontend and Backend Development.
+- 🚀 Improving my skills through real-time projects.
+- 🎯 My goal is to become a skilled Full Stack Developer.
+
+### Technical Skills
+
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+- Python
+- Django
+
+### Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/sivasakthi30/
+- GitHub: https://github.com/sivasakthi-3003
